@@ -1,0 +1,103 @@
+:root {
+  color-scheme: light;
+  --ink: #172f30;
+  --accent: #006451;
+  --muted: #526669;
+  --line: #cfdbd6;
+  --paper: #fff;
+  --ground: #f3f5ef;
+  font: 16px/1.5 "Segoe UI", system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--ground);
+}
+* { box-sizing: border-box }
+body, h1, h2, h3, dl, dd { margin: 0 }
+[hidden] { display: none !important }
+a { color: var(--accent) }
+button, input, select, textarea { font: inherit; color: inherit }
+button, input, select, textarea { min-height: 44px; border: 1px solid var(--line); border-radius: 7px; padding: 8px 12px; background: white }
+button { cursor: pointer; font-weight: 600 }
+button:hover { border-color: var(--accent); background: #eaf3ed }
+:focus-visible { outline: 3px solid #cc7e00; outline-offset: 3px }
+header { background: #112f30; color: white }
+.top, main { width: min(1240px,100%); margin: auto; padding-inline: clamp(16px,4vw,48px) }
+.top, .account, .brand, .role, .bar { display: flex; align-items: center }
+.top, .bar { justify-content: space-between; gap: 12px }
+.top { min-height: 66px }
+.brand, .github { text-decoration: none; color: inherit }
+.brand { gap: 10px; font-size: 23px; font-weight: 750 }
+.account { gap: 24px }
+.role { flex-direction: row; gap: 9px; color: #d3e2da }
+.role select { color: white; background: #244443; border-color: #506969; font-size: 14px; width: auto }
+.github { font-size: 14px }
+main { padding-bottom: 32px }
+.intro { display: grid; grid-template-columns: 1.6fr 1fr; margin: 26px 0; border-radius: 16px; overflow: hidden; background: #123d39; color: #fff }
+.overview, .warehouses { padding: clamp(20px,3vw,36px) }
+.overview { background: linear-gradient(115deg,#113a37,#195743) }
+h1, h2, h3 { line-height: 1.15; text-wrap: balance }
+h1 { font-size: clamp(34px,4vw,56px); letter-spacing: -.052em }
+h2 { font-size: clamp(21px,2vw,28px); letter-spacing: -.035em }
+h3 { font-size: 20px; letter-spacing: -.025em }
+.overview p { margin: 9px 0 18px; color: #d3e7d8 }
+.totals { display: flex; flex-wrap: wrap; gap: clamp(16px,3vw,44px) }
+.totals dt { color: #d3e7d8; font-size: 13px }
+.totals dd { font-size: clamp(26px,3vw,40px); font-weight: 620; line-height: 1.2; font-variant-numeric: tabular-nums }
+.warehouses { background: #dcedd7; color: #183e31 }
+.warehouses h2 { font-size: 19px; margin-bottom: 10px }
+#warehouse-bars button { display: grid; grid-template-columns: 100px 1fr 22px; align-items: center; gap: 12px; width: 100%; padding: 4px; min-height: 34px; background: transparent; border: 0; text-align: left; font-size: 14px }
+#warehouse-bars button:hover { background: #cbe0c6 }
+progress { appearance: none; width: 100%; height: 7px; border: 0; border-radius: 5px; background: #c0d2bd; overflow: hidden; accent-color: var(--accent) }
+progress::-webkit-progress-bar { background: #c0d2bd }
+progress::-webkit-progress-value { background: #457c56 }
+progress::-moz-progress-bar { background: #457c56 }
+nav { display: flex; gap: 2px; margin-bottom: 14px; border-bottom: 1px solid var(--line) }
+nav button { background: transparent; border: none; border-bottom: 3px solid transparent; border-radius: 0; color: var(--muted) }
+nav button[aria-pressed=true] { border-color: var(--accent); color: var(--accent) }
+section { border: 1px solid var(--line); background: var(--paper); border-radius: 14px; padding: clamp(16px,2.4vw,30px) }
+.primary { background: var(--accent); color: white; border-color: var(--accent) }
+.primary:hover { color: white; background: #034c3e }
+label { display: flex; flex-direction: column; gap: 5px; font-size: 14px; font-weight: 600 }
+input, select, textarea { width: 100%; min-width: 0 }
+.filters, .form-grid, .cards { display: grid; gap: 14px }
+.filters { grid-template-columns: 1.65fr repeat(3,minmax(0,1fr)); margin: 22px 0 }
+.cards { grid-template-columns: repeat(3,minmax(0,1fr)) }
+article { display: flex; flex-direction: column; gap: 11px; min-width: 0; padding: 18px; border: 1px solid var(--line); border-top: 3px solid #8eae90; border-radius: 9px; overflow-wrap: anywhere }
+article small { color: #3a6351; font: 650 12px/1.4 Consolas, monospace; letter-spacing: .06em }
+article dl { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px }
+article dt { font-size: 12px; color: var(--muted) }
+article dd { font-size: 14px }
+article .bar { margin-top: auto; border-top: 1px solid var(--line); padding-top: 10px }
+article button { color: var(--accent); font-size: 14px }
+#count { font: 500 14px/1.4 "Segoe UI", sans-serif; color: var(--muted); white-space: nowrap }
+.stats { display: grid; gap: 12px }
+.stat { display: grid; grid-template-columns: minmax(150px,1fr) 2fr 130px; align-items: center; gap: 16px }
+.model { display: block; width: 100%; margin-top: 16px; border: 1px solid var(--line) }
+#empty { padding: 20px 0; text-align: center }
+footer { margin-top: 20px }
+dialog { width: min(620px,96vw); max-height: 90dvh; border: 1px solid var(--line); border-radius: 14px; padding: 22px; color: var(--ink) }
+dialog::backdrop { background: #102b2bb5 }
+.form-grid { grid-template-columns: 1fr 1fr; margin: 18px 0 }
+.wide { grid-column: 1/-1 }
+#form-error { color: #9c2b29 }
+@media(max-width: 850px) {
+  .cards, .filters { grid-template-columns: repeat(2,minmax(0,1fr)) }
+  .intro { grid-template-columns: 1.2fr 1fr }
+}
+@media(max-width: 620px) {
+  .account { gap: 10px }
+  .role span { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden }
+  .intro { grid-template-columns: 1fr; margin: 16px 0 }
+  .overview, .warehouses { padding: 17px }
+  .warehouses h2 { margin-bottom: 5px }
+  #warehouse-bars { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 12px }
+  #warehouse-bars button { grid-template-columns: 1fr auto; gap: 4px; min-height: 44px }
+  #warehouse-bars progress { grid-row: 2; grid-column: 1/-1; height: 4px }
+  .cards { grid-template-columns: 1fr }
+  .bar { flex-wrap: wrap }
+  .stat { grid-template-columns: 1fr auto; gap: 5px }
+  .stat progress { grid-row: 2; grid-column: 1/-1 }
+}
+@media(max-width: 380px) {
+  .filters, .form-grid { grid-template-columns: 1fr }
+  .top { flex-wrap: wrap }
+}

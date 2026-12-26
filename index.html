@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Публичная демонстрация системы учёта бытовой техники Контур">
+  <meta name="theme-color" content="#123b32">
+  <title>Контур — демонстрация каталога</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="demo.css">
+  <script src="demo.js" defer></script>
+</head>
+<body>
+  <header><div class="top">
+    <a class="brand" href="./"><img src="icon.svg" alt="" width="31" height="31">Контур</a>
+    <div class="account"><label class="role"><span>Роль</span>
+      <select id="role"><option value="manager">Менеджер</option><option value="admin">Администратор</option></select></label>
+    <a class="github" href="https://github.com/chronopose/kontur-demo">GitHub ↗</a></div>
+  </div></header>
+  <main>
+    <div class="intro">
+      <div class="overview">
+        <h1>Каталог техники</h1>
+        <p>Учебная база магазина. Изменения сохраняются в этом браузере.</p>
+        <dl class="totals">
+          <div><dt>Товары</dt><dd id="total-items">—</dd></div>
+          <div><dt>Категории</dt><dd id="total-categories">—</dd></div>
+          <div><dt>Поставщики</dt><dd id="total-suppliers">—</dd></div>
+        </dl>
+      </div>
+      <aside class="warehouses"><h2>Товары на складах</h2><div id="warehouse-bars"></div></aside>
+    </div>
+    <nav aria-label="Разделы">
+      <button data-tab="catalog" aria-pressed="true">Каталог</button>
+      <button data-tab="analytics" aria-pressed="false">Сводка</button>
+      <button data-tab="model" aria-pressed="false">Модель БД</button>
+    </nav>
+    <section id="catalog">
+      <div class="bar"><h2>Карточки товаров <span id="count"></span></h2><button id="add" class="primary">Добавить товар</button></div>
+      <form class="filters" id="filters">
+        <label>Поиск<input type="search" name="q" placeholder="Название, бренд или артикул"></label>
+        <label>Категория<select name="category"><option value="">Все категории</option></select></label>
+        <label>Склад<select name="warehouse"><option value="">Все склады</option></select></label>
+        <label>Порядок<select name="sort">
+          <option value="initial">Исходный</option><option value="name">По названию</option><option value="warranty">Дольше гарантия</option>
+        </select></label>
+      </form>
+      <div id="cards" class="cards"></div>
+      <div id="empty" hidden><h3>Товаров не найдено</h3><p>Попробуйте другой запрос или выберите все склады.</p><button id="clear" type="button">Сбросить фильтры</button></div>
+    </section>
+    <section id="analytics" hidden>
+      <h2>Сводка по категориям</h2><p>Количество карточек и средняя гарантия в месяцах.</p>
+      <div class="stats" id="stats"></div>
+    </section>
+    <section id="model" hidden>
+      <h2>Модель в diagrams.net</h2>
+      <p>На одном листе собраны все шесть таблиц PostgreSQL, их столбцы, ключи и связи.</p>
+      <p><a href="Kontur.drawio" download>Скачать файл diagrams.net</a> · <a href="drawio-physical.png" target="_blank" rel="noopener">Открыть схему в полном размере</a></p>
+      <a href="drawio-physical.png" aria-label="Открыть полный снимок модели в diagrams.net"><img class="model" src="drawio-physical.png" alt="Физическая модель в diagrams.net. Таблицы товара, склада, поставщика, журнала, заказа и позиции заказа"></a>
+    </section>
+    <footer><button id="reset">Восстановить учебные данные</button></footer>
+    <p id="feedback" aria-live="polite"></p>
+  </main>
+  <dialog id="editor" aria-labelledby="editor-title">
+    <form id="edit">
+      <h2 id="editor-title">Карточка товара</h2>
+      <div class="form-grid">
+        <label>Товар<input required maxlength="60" name="item_name"></label>
+        <label>Артикул<input required maxlength="30" name="sku"></label>
+        <label>Категория<input required maxlength="40" name="category_name"></label>
+        <label>Бренд<input required maxlength="40" name="brand_name"></label>
+        <label>Модель<input required maxlength="60" name="model_name"></label>
+        <label>Гарантия, мес.<input type="number" min="0" max="120" required name="warranty_months"></label>
+        <label>Поставщик<select required name="supplier_name"></select></label>
+        <label>Склад<select required name="warehouse_name"></select></label>
+        <label class="wide">Описание<textarea maxlength="200" name="item_description" rows="2"></textarea></label>
+      </div>
+      <p id="form-error" aria-live="polite"></p>
+      <div class="bar"><button type="button" id="cancel">Отмена</button><button class="primary">Сохранить</button></div>
+    </form>
+  </dialog>
+</body>
+</html>

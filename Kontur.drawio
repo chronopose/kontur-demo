@@ -1,0 +1,179 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Полная модель PostgreSQL" id="kontur-schema">
+    <mxGraphModel pageWidth="870" pageHeight="850" page="1" grid="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="supplier" parent="1" value="supplier" vertex="1" style="fillColor=#16394b;fontColor=#ffffff;strokeColor=#bbcfd4;fontFamily=Arial;fontSize=19;fontStyle=1;align=left;spacingLeft=10;">
+          <mxGeometry as="geometry" x="35" y="18" width="340" height="36" />
+        </mxCell>
+        <mxCell id="supplier.supplier_id" parent="1" value="PK    supplier_id        integer" vertex="1" style="fontColor=#193849;strokeColor=#bfd0d4;fontFamily=Consolas;fontSize=16;align=left;spacingLeft=10;fillColor=#e8f3f0;fontStyle=1;">
+          <mxGeometry as="geometry" x="35" y="54" width="340" height="27" />
+        </mxCell>
+        <mxCell id="supplier.supplier_name" parent="1" value="U*    supplier_name      varchar(100)" vertex="1" style="fontColor=#193849;strokeColor=#bfd0d4;fontFamily=Consolas;fontSize=16;align=left;spacingLeft=10;fillColor=#e8f3f0;fontStyle=1;">
+          <mxGeometry as="geometry" x="35" y="81" width="340" height="27" />
+        </mxCell>
+        <mxCell id="warehouse" parent="1" value="warehouse" vertex="1" style="fillColor=#16394b;fontColor=#ffffff;strokeColor=#bbcfd4;fontFamily=Arial;fontSize=19;fontStyle=1;align=left;spacingLeft=10;">
+          <mxGeometry as="geometry" x="490" y="18" width="340" height="36" />
+        </mxCell>
+        <mxCell id="warehouse.warehouse_id" parent="1" value="PK    warehouse_id       integer" vertex="1" style="fontColor=#193849;strokeColor=#bfd0d4;fontFamily=Consolas;fontSize=16;align=left;spacingLeft=10;fillColor=#e8f3f0;fontStyle=1;">
+          <mxGeometry as="geometry" x="490" y="54" width="340" height="27" />
+        </mxCell>
+        <mxCell id="warehouse.warehouse_name" parent="1" value="U*    warehouse_name     varchar(50)" vertex="1" style="fontColor=#193849;strokeColor=#bfd0d4;fontFamily=Consolas;fontSize=16;align=left;spacingLeft=10;fillColor=#e8f3f0;fontStyle=1;">
+          <mxGeometry as="geometry" x="490" y="81" width="340" height="27" />
+        </mxCell>
+        <mxCell id="item" parent="1" value="item" vertex="1" style="fillColor=#16394b;fontColor=#ffffff;strokeColor=#bbcfd4;fontFamily=Arial;fontSize=19;fontStyle=1;align=left;spacingLeft=10;">
+          <mxGeometry as="geometry" x="35" y="148" width="340" height="36" />
+        </mxCell>
+        <mxCell id="item.item_id" parent="1" value="PK    item_id            integer" vertex="1" style="fontColor=#193849;strokeColor=#bfd0d4;fontFamily=Consolas;fontSize=16;align=left;spacingLeft=10;fillColor=#e8f3f0;fontStyle=1;">
+          <mxGeometry as="geometry" x="35" y="184" width="340" height="27" />
+        </mxCell>
+        <mxCell id="item.item_name" parent="1" value="      item_name          varchar(60)" vertex="1" style="fontColor=#193849;strokeColor=#bfd0d4;fontFamily=Consolas;fontSize=16;align=left;spacingLeft=10;fillColor=#ffffff;">
+          <mxGeometry as="geometry" x="35" y="211" width="340" height="27" />
+        </mxCell>
+        <mxCell id="item.item_description" parent="1" value="      item_description   varchar(200)" vertex="1" style="fontColor=#193849;strokeColor=#bfd0d4;fontFamily=Consolas;fontSize=16;align=left;spacingLeft=10;fillColor=#ffffff;">
+          <mxGeometry as="geometry" x="35" y="238" width="340" height="27" />
+        </mxCell>
+        <mxCell id="item.category_name" parent="1" value="      category_name      varchar(40)" vertex="1" style="fontColor=#193849;strokeColor=#bfd0d4;fontFamily=Consolas;fontSize=16;align=left;spacingLeft=10;fillColor=#ffffff;">
+          <mxGeometry as="geometry" x="35" y="265" width="340" height="27" />
+        </mxCell>
+        <mxCell id="item.brand_name" parent="1" value="      brand_name         varchar(40)" vertex="1" style="fontColor=#193849;strokeColor=#bfd0d4;fontFamily=Consolas;fontSize=16;align=left;spacingLeft=10;fillColor=#ffffff;">
+          <mxGeometry as="geometry" x="35" y="292" width="340" height="27" />
+        </mxCell>
+        <mxCell id="item.model_name" parent="1" value="      model_name         varchar(60)" vertex="1" style="fontColor=#193849;strokeColor=#bfd0d4;fontFamily=Consolas;fontSize=16;align=left;spacingLeft=10;fillColor=#ffffff;">
+          <mxGeometry as="geometry" x="35" y="319" width="340" height="27" />
+        </mxCell>
+        <mxCell id="item.sku" parent="1" value="U     sku                varchar(30)" vertex="1" style="fontColor=#193849;strokeColor=#bfd0d4;fontFamily=Consolas;fontSize=16;align=left;spacingLeft=10;fillColor=#e8f3f0;fontStyle=1;">
+          <mxGeometry as="geometry" x="35" y="346" width="340" height="27" />
+        </mxCell>
+        <mxCell id="item.warranty_months" parent="1" value="      warranty_months    smallint" vertex="1" style="fontColor=#193849;strokeColor=#bfd0d4;fontFamily=Consolas;fontSize=16;align=left;spacingLeft=10;fillColor=#ffffff;">
+          <mxGeometry as="geometry" x="35" y="373" width="340" height="27" />
+        </mxCell>
+        <mxCell id="item.supplier_id" parent="1" value="FK    supplier_id        integer" vertex="1" style="fontColor=#193849;strokeColor=#bfd0d4;fontFamily=Consolas;fontSize=16;align=left;spacingLeft=10;fillColor=#e8f3f0;fontStyle=1;">
+          <mxGeometry as="geometry" x="35" y="400" width="340" height="27" />
+        </mxCell>
+        <mxCell id="item.warehouse_id" parent="1" value="FK    warehouse_id       integer" vertex="1" style="fontColor=#193849;strokeColor=#bfd0d4;fontFamily=Consolas;fontSize=16;align=left;spacingLeft=10;fillColor=#e8f3f0;fontStyle=1;">
+          <mxGeometry as="geometry" x="35" y="427" width="340" height="27" />
+        </mxCell>
+        <mxCell id="customer_order" parent="1" value="customer_order" vertex="1" style="fillColor=#16394b;fontColor=#ffffff;strokeColor=#bbcfd4;fontFamily=Arial;fontSize=19;fontStyle=1;align=left;spacingLeft=10;">
+          <mxGeometry as="geometry" x="490" y="148" width="340" height="36" />
+        </mxCell>
+        <mxCell id="customer_order.order_id" parent="1" value="PK    order_id           bigint" vertex="1" style="fontColor=#193849;strokeColor=#bfd0d4;fontFamily=Consolas;fontSize=16;align=left;spacingLeft=10;fillColor=#e8f3f0;fontStyle=1;">
+          <mxGeometry as="geometry" x="490" y="184" width="340" height="27" />
+        </mxCell>
+        <mxCell id="customer_order.checkout_key" parent="1" value="U     checkout_key       uuid" vertex="1" style="fontColor=#193849;strokeColor=#bfd0d4;fontFamily=Consolas;fontSize=16;align=left;spacingLeft=10;fillColor=#e8f3f0;fontStyle=1;">
+          <mxGeometry as="geometry" x="490" y="211" width="340" height="27" />
+        </mxCell>
+        <mxCell id="customer_order.created_at" parent="1" value="      created_at         timestamptz" vertex="1" style="fontColor=#193849;strokeColor=#bfd0d4;fontFamily=Consolas;fontSize=16;align=left;spacingLeft=10;fillColor=#ffffff;">
+          <mxGeometry as="geometry" x="490" y="238" width="340" height="27" />
+        </mxCell>
+        <mxCell id="customer_order.customer_name" parent="1" value="      customer_name      varchar(100)" vertex="1" style="fontColor=#193849;strokeColor=#bfd0d4;fontFamily=Consolas;fontSize=16;align=left;spacingLeft=10;fillColor=#ffffff;">
+          <mxGeometry as="geometry" x="490" y="265" width="340" height="27" />
+        </mxCell>
+        <mxCell id="customer_order.phone" parent="1" value="      phone              varchar(32)" vertex="1" style="fontColor=#193849;strokeColor=#bfd0d4;fontFamily=Consolas;fontSize=16;align=left;spacingLeft=10;fillColor=#ffffff;">
+          <mxGeometry as="geometry" x="490" y="292" width="340" height="27" />
+        </mxCell>
+        <mxCell id="customer_order.status" parent="1" value="      status             text" vertex="1" style="fontColor=#193849;strokeColor=#bfd0d4;fontFamily=Consolas;fontSize=16;align=left;spacingLeft=10;fillColor=#ffffff;">
+          <mxGeometry as="geometry" x="490" y="319" width="340" height="27" />
+        </mxCell>
+        <mxCell id="audit_log" parent="1" value="audit_log" vertex="1" style="fillColor=#16394b;fontColor=#ffffff;strokeColor=#bbcfd4;fontFamily=Arial;fontSize=19;fontStyle=1;align=left;spacingLeft=10;">
+          <mxGeometry as="geometry" x="35" y="493" width="340" height="36" />
+        </mxCell>
+        <mxCell id="audit_log.id" parent="1" value="PK    id                 bigint" vertex="1" style="fontColor=#193849;strokeColor=#bfd0d4;fontFamily=Consolas;fontSize=16;align=left;spacingLeft=10;fillColor=#e8f3f0;fontStyle=1;">
+          <mxGeometry as="geometry" x="35" y="529" width="340" height="27" />
+        </mxCell>
+        <mxCell id="audit_log.changed_at" parent="1" value="      changed_at         timestamptz" vertex="1" style="fontColor=#193849;strokeColor=#bfd0d4;fontFamily=Consolas;fontSize=16;align=left;spacingLeft=10;fillColor=#ffffff;">
+          <mxGeometry as="geometry" x="35" y="556" width="340" height="27" />
+        </mxCell>
+        <mxCell id="audit_log.actor" parent="1" value="      actor              name" vertex="1" style="fontColor=#193849;strokeColor=#bfd0d4;fontFamily=Consolas;fontSize=16;align=left;spacingLeft=10;fillColor=#ffffff;">
+          <mxGeometry as="geometry" x="35" y="583" width="340" height="27" />
+        </mxCell>
+        <mxCell id="audit_log.action" parent="1" value="      action             text" vertex="1" style="fontColor=#193849;strokeColor=#bfd0d4;fontFamily=Consolas;fontSize=16;align=left;spacingLeft=10;fillColor=#ffffff;">
+          <mxGeometry as="geometry" x="35" y="610" width="340" height="27" />
+        </mxCell>
+        <mxCell id="audit_log.entity" parent="1" value="      entity             text" vertex="1" style="fontColor=#193849;strokeColor=#bfd0d4;fontFamily=Consolas;fontSize=16;align=left;spacingLeft=10;fillColor=#ffffff;">
+          <mxGeometry as="geometry" x="35" y="637" width="340" height="27" />
+        </mxCell>
+        <mxCell id="audit_log.entity_id" parent="1" value="      entity_id          integer" vertex="1" style="fontColor=#193849;strokeColor=#bfd0d4;fontFamily=Consolas;fontSize=16;align=left;spacingLeft=10;fillColor=#ffffff;">
+          <mxGeometry as="geometry" x="35" y="664" width="340" height="27" />
+        </mxCell>
+        <mxCell id="audit_log.old_data" parent="1" value="      old_data           jsonb" vertex="1" style="fontColor=#193849;strokeColor=#bfd0d4;fontFamily=Consolas;fontSize=16;align=left;spacingLeft=10;fillColor=#ffffff;">
+          <mxGeometry as="geometry" x="35" y="691" width="340" height="27" />
+        </mxCell>
+        <mxCell id="audit_log.new_data" parent="1" value="      new_data           jsonb" vertex="1" style="fontColor=#193849;strokeColor=#bfd0d4;fontFamily=Consolas;fontSize=16;align=left;spacingLeft=10;fillColor=#ffffff;">
+          <mxGeometry as="geometry" x="35" y="718" width="340" height="27" />
+        </mxCell>
+        <mxCell id="customer_order_line" parent="1" value="customer_order_line" vertex="1" style="fillColor=#16394b;fontColor=#ffffff;strokeColor=#bbcfd4;fontFamily=Arial;fontSize=19;fontStyle=1;align=left;spacingLeft=10;">
+          <mxGeometry as="geometry" x="490" y="453" width="340" height="36" />
+        </mxCell>
+        <mxCell id="customer_order_line.order_id" parent="1" value="PK/FK order_id           bigint" vertex="1" style="fontColor=#193849;strokeColor=#bfd0d4;fontFamily=Consolas;fontSize=16;align=left;spacingLeft=10;fillColor=#e8f3f0;fontStyle=1;">
+          <mxGeometry as="geometry" x="490" y="489" width="340" height="27" />
+        </mxCell>
+        <mxCell id="customer_order_line.item_id" parent="1" value="FK    item_id            integer NULL" vertex="1" style="fontColor=#193849;strokeColor=#bfd0d4;fontFamily=Consolas;fontSize=16;align=left;spacingLeft=10;fillColor=#e8f3f0;fontStyle=1;">
+          <mxGeometry as="geometry" x="490" y="516" width="340" height="27" />
+        </mxCell>
+        <mxCell id="customer_order_line.sku" parent="1" value="PK    sku                varchar(30)" vertex="1" style="fontColor=#193849;strokeColor=#bfd0d4;fontFamily=Consolas;fontSize=16;align=left;spacingLeft=10;fillColor=#e8f3f0;fontStyle=1;">
+          <mxGeometry as="geometry" x="490" y="543" width="340" height="27" />
+        </mxCell>
+        <mxCell id="customer_order_line.item_name" parent="1" value="      item_name          varchar(60)" vertex="1" style="fontColor=#193849;strokeColor=#bfd0d4;fontFamily=Consolas;fontSize=16;align=left;spacingLeft=10;fillColor=#ffffff;">
+          <mxGeometry as="geometry" x="490" y="570" width="340" height="27" />
+        </mxCell>
+        <mxCell id="customer_order_line.quantity" parent="1" value="      quantity           integer" vertex="1" style="fontColor=#193849;strokeColor=#bfd0d4;fontFamily=Consolas;fontSize=16;align=left;spacingLeft=10;fillColor=#ffffff;">
+          <mxGeometry as="geometry" x="490" y="597" width="340" height="27" />
+        </mxCell>
+        <mxCell id="customer_order_line.ordered_item_id" parent="1" value="      ordered_item_id    integer NULL" vertex="1" style="fontColor=#193849;strokeColor=#bfd0d4;fontFamily=Consolas;fontSize=16;align=left;spacingLeft=10;fillColor=#ffffff;">
+          <mxGeometry as="geometry" x="490" y="624" width="340" height="27" />
+        </mxCell>
+        <mxCell id="order-item-note" parent="1" value="ordered_item_id сохраняет исходный номер товара для проверки повторной отправки заказа." vertex="1" style="fillColor=none;strokeColor=none;fontColor=#244852;fontFamily=Arial;fontSize=15;align=left;verticalAlign=top;whiteSpace=wrap;spacingLeft=0;">
+          <mxGeometry as="geometry" x="490" y="657" width="340" height="66" />
+        </mxCell>
+        <mxCell id="fk-supplier" parent="1" edge="1" source="supplier.supplier_id" target="item.supplier_id" value="1 : 0..*" style="exitX=0;exitY=0.5;entryX=0;entryY=0.5;edgeStyle=segmentEdgeStyle;jumpStyle=arc;jumpSize=8;endArrow=block;endFill=1;strokeColor=#14705c;strokeWidth=2;fontFamily=Arial;fontSize=14;fontColor=#0e5145;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" x="-0.58">
+            <Array as="points">
+              <mxPoint x="18" y="68" />
+              <mxPoint x="18" y="414" />
+            </Array>
+            <mxPoint as="offset" x="34" y="0" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-warehouse" parent="1" edge="1" source="warehouse.warehouse_id" target="item.warehouse_id" value="1 : 0..*" style="exitX=0;exitY=0.5;entryX=1;entryY=0.5;edgeStyle=segmentEdgeStyle;jumpStyle=arc;jumpSize=8;endArrow=block;endFill=1;strokeColor=#14705c;strokeWidth=2;fontFamily=Arial;fontSize=14;fontColor=#0e5145;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" x="-0.54">
+            <Array as="points">
+              <mxPoint x="467" y="68" />
+              <mxPoint x="467" y="441" />
+            </Array>
+            <mxPoint as="offset" x="-37" y="0" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-item" parent="1" edge="1" source="item.item_id" target="customer_order_line.item_id" value="0..1 : 0..*" style="exitX=1;exitY=0.5;entryX=0;entryY=0.5;edgeStyle=segmentEdgeStyle;jumpStyle=arc;jumpSize=8;endArrow=block;endFill=1;strokeColor=#14705c;strokeWidth=2;fontFamily=Arial;fontSize=14;fontColor=#0e5145;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" x="0.48">
+            <Array as="points">
+              <mxPoint x="397" y="197" />
+              <mxPoint x="397" y="529" />
+            </Array>
+            <mxPoint as="offset" x="40" y="0" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-order" parent="1" edge="1" source="customer_order.order_id" target="customer_order_line.order_id" value="1 : 1..*" style="exitX=1;exitY=0.5;entryX=1;entryY=0.5;edgeStyle=segmentEdgeStyle;jumpStyle=arc;jumpSize=8;endArrow=block;endFill=1;strokeColor=#14705c;strokeWidth=2;fontFamily=Arial;fontSize=14;fontColor=#0e5145;labelBackgroundColor=#ffffff;">
+          <mxGeometry as="geometry" relative="1" x="0.45">
+            <Array as="points">
+              <mxPoint x="855" y="197" />
+              <mxPoint x="855" y="503" />
+            </Array>
+            <mxPoint as="offset" x="-36" y="0" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="audit-note" parent="1" value="Журнал изменений хранит историю в JSONB." vertex="1" style="fillColor=none;strokeColor=none;fontColor=#244852;fontFamily=Arial;fontSize=15;align=left;spacingLeft=0;">
+          <mxGeometry as="geometry" x="35" y="747" width="340" height="24" />
+        </mxCell>
+        <mxCell id="keys" parent="1" value="PK — первичный ключ · FK — внешний ключ · U — уникальность · U* — уникальность по name_key()" vertex="1" style="fillColor=none;strokeColor=none;fontColor=#244852;fontFamily=Arial;fontSize=15;align=left;spacingLeft=0;">
+          <mxGeometry as="geometry" x="35" y="787" width="800" height="22" />
+        </mxCell>
+        <mxCell id="fk-rules" parent="1" value="При удалении товара item_id в позиции обнуляется. Удаление заказа каскадно удаляет его позиции." vertex="1" style="fillColor=none;strokeColor=none;fontColor=#244852;fontFamily=Arial;fontSize=15;align=left;spacingLeft=0;">
+          <mxGeometry as="geometry" x="35" y="814" width="800" height="22" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
